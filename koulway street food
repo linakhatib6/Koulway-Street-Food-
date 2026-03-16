@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koulway Street Food Tétouan - 4.6⭐ Tacos Burgers Pizza</title>
+    <meta name="description" content="Koulway Street Food Tétouan 232 Av. Omar Al Mokhtar. 4.6⭐ 636 avis. Tacos, burgers, pizzas, riz crousty. Livraison Glovo.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-utensils"></i> Koulway Street Food
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#about">À Propos</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Photos</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Koulway Street Food</h1>
+            <p>Les meilleurs tacos, burgers & pizzas de Tétouan</p>
+            <div class="rating">
+                <span class="stars">⭐⭐⭐⭐⭐ 4.6</span>
+                <span class="reviews">636 avis Google</span>
+            </div>
+            <div class="cta-buttons">
+                <a href="https://goo.gl/maps/KoulwayTetouan" class="btn-primary" target="_blank">
+                    <i class="fas fa-map-marker-alt"></i> Commander sur Glovo
+                </a>
+                <a href="https://wa.me/212612345678" class="btn-secondary" target="_blank">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+            <div class="hero-address">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>232 Av. Omar Al Mokhtar, Tétouan</span>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://via.placeholder.com/500x400/ff6b35/ffffff?text=Koulway+Street+Food" alt="Koulway">
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>À Propos de Koulway</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Qualité & Saveur depuis 2015</h3>
+                    <p>Koulway Street Food est le leader incontesté de la street food à Tétouan. Nous proposons des tacos croustillants, des burgers juteux et des pizzas maison préparées avec des ingrédients frais et de qualité.</p>
+                    <ul class="features">
+                        <li><i class="fas fa-check-circle"></i> Ingrédients frais 100%</li>
+                        <li><i class="fas fa-check-circle"></i> Préparation rapide (15-20 min)</li>
+                        <li><i class="fas fa-check-circle"></i> Livraison Glovo disponible</li>
+                        <li><i class="fas fa-check-circle"></i> Ambiance familiale</li>
+                        <li><i class="fas fa-check-circle"></i> Prix compétitifs</li>
+                    </ul>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h3>636+</h3>
+                        <p>Avis clients</p>
+                    </div>
+                    <div class="stat">
+                        <h3>4.6⭐</h3>
+                        <p>Note moyenne</p>
+                    </div>
+                    <div class="stat">
+                        <h3>10+</h3>
+                        <p>Ans d'expérience</p>
+                    </div>
+                    <div class="stat">
+                        <h3>154+</h3>
+                        <p>Photos Google</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2>Notre Menu</h2>
+            <p class="menu-subtitle">Tous nos plats sont préparés frais à la commande</p>
+            
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="tacos">Tacos</button>
+                <button class="category-btn" data-category="burgers">Burgers</button>
+                <button class="category-btn" data-category="pizzas">Pizzas</button>
+                <button class="category-btn" data-category="riz">Riz</button>
+            </div>
+
+            <div class="menu-items">
+                <!-- TACOS -->
+                <div class="menu-category" data-category="tacos">
+                    <div class="menu-item">
+                        <h3>Tacos Mexicain</h3>
+                        <p>Poulet, oignons, tomates, sauce spéciale</p>
+                        <span class="price">45 MAD</span>
+                    </div>
+                    <div class="menu-item">
+                        <h3>Tacos Boeuf Épicé</h3>
+                        <p>Boeuf haché, épices, fromage, roquette</p>
+                        <span class="price">55 MAD</span>
+                    </div>
+                    <div class="menu-item">
+                        <h3>Tacos Poulet Crispy</h3>
+                        <p>Poulet pané croustillant, sauce BBQ, mayo</p>
+                        <span class="price">50 MAD</span>
+                    </div>
+                </div>
+
+                <!-- BURGERS -->
+                <div class="menu-category hidden" data-category="burgers">
+                    <div class="menu-item">
+                        <h3>Le Parisien</h3>
+                        <p>Boeuf, fromage, laitue, tomate, cornichon</p>
+                        <span class="price">69 MAD</span>
+                    </div>
+                    <div class="menu-item">
+                        <h3>Burger Chicken Deluxe</h3>
+                        <p>Poulet croustillant, bacon, fromage cheddar</p>
+                        <span class="price">75 MAD</span>
+                    </div>
+                    <div class="menu-item">
+                        <h3>Double Cheese Burger</h3>
+                        <p>Double boeuf, double fromage, sauce maison</p>
+                        <span class="price">85 MAD</span>
+                    </div>
+                </div>
+
+                <!-- PIZZAS -->
+                <div class="menu-category hidden" data-category="pizzas">
+                    <div class="menu-item">
+                        <h3>Pizza Fruit De Mer</h3>
+                        <p>Crevettes, moules, tomate, fromage</p>
+                        <span class="price">92 MAD</span>
+                    </div>
+                    <div class="menu-item">
+                        <h3>Pizza 4 Fromages</h3>
+                        <p>Mozzarella, chèvre, bleu, parmesan</p>
+                        <span class="price">65 MAD</span>
+                    </div>
+                    <div class="menu-item">
+                        <h3>Pizza Carnivore</h3>
+                        <p>Boeuf, poulet, bacon, saucisse</p>
+                        <span class="price">80 MAD</span>
+                    </div>
+                </div>
+
+                <!-- RIZ CROUSTY -->
+                <div class="menu-category hidden" data-category="riz">
+                    <div class="menu-item">
+                        <h3>Riz Crousty Poulet</h3>
+                        <p>Riz croustillant, poulet, légumes, sauce</p>
+                        <span class="price">55 MAD</span>
+                    </div>
+                    <div class="menu-item">
+                        <h3>Riz Crousty Boeuf</h3>
+                        <p>Riz croustillant, boeuf, oignons, épices</p>
+                        <span class="price">65 MAD</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2><i class="fas fa-images"></i> Galerie Photos (154+ sur Google)</h2>
+            <p class="gallery-subtitle">Tacos croustillants, burgers juteux, pizzas maison & ambiance familiale</p>
+            
+            <div class="photo-grid">
+                <a href="https://via.placeholder.com/800x600/ff6b35/ffffff?text=Tacos+Mexicains" data-lightbox="koulway" data-title="Tacos Mexicains signature">
+                    <img src="https://via.placeholder.com/300x225/ff6b35/ffffff?text=Tacos" loading="lazy" alt="Tacos Koulway">
+                </a>
+                <a href="https://via.placeholder.com/800x600/4ecdc4/ffffff?text=Burger+Parisien" data-lightbox="koulway" data-title="Burger Le Parisien 69 MAD">
+                    <img src="https://via.placeholder.com/300x225/4ecdc4/ffffff?text=Burger" loading="lazy" alt="Burger Parisien">
+                </a>
+                <a href="https://via.placeholder.com/800x600/f7dc6f/ffffff?text=Pizza+Fruits+Mer" data-lightbox="koulway" data-title="Pizza Fruit De Mer 92 MAD">
+                    <img src="https://via.placeholder.com/300x225/f7dc6f/ffffff?text=Pizza" loading="lazy" alt="Pizza Seafood">
+                </a>
+                <a href="https://via.placeholder.com/800x600/bb8fce/ffffff?text=Riz+Crousty" data-lightbox="koulway" data-title="Riz Crousty signature">
+                    <img src="https://via.placeholder.com/300x225/bb8fce/ffffff?text=Riz+Crousty" loading="lazy" alt="Riz Crousty">
+                </a>
+                <a href="https://via.placeholder.com/800x600/85c1e2/ffffff?text=Sandwich+Indien" data-lightbox="koulway" data-title="Sandwich L'Indien 60 MAD">
+                    <img src="https://via.placeholder.com/300x225/85c1e2/ffffff?text=Sandwich" loading="lazy" alt="Sandwich Indien">
+                </a>
+                <a href="https://via.placeholder.com/800x600/f8b88b/ffffff?text=Ambiance+Koulway" data-lightbox="koulway" data-title="Intérieur cabines familiales">
+                    <img src="https://via.placeholder.com/300x225/f8b88b/ffffff?text=Ambiance" loading="lazy" alt="Ambiance Koulway">
+                </a>
+                <a href="https://via.placeholder.com/800x600/abebc6/ffffff?text=Pizza+4+Fromages" data-lightbox="koulway" data-title="Pizza 4 Fromages 65 MAD">
+                    <img src="https://via.placeholder.com/300x225/abebc6/ffffff?text=Pizza+4+Fromages" loading="lazy" alt="Pizza Fromages">
+                </a>
+                <a href="https://via.placeholder.com/800x600/f5b7b1/ffffff?text=Equipe+Koulway" data-lightbox="koulway" data-title="Comptoir & équipe souriante">
+                    <img src="https://via.placeholder.com/300x225/f5b7b1/ffffff?text=Equipe" loading="lazy" alt="Équipe Koulway">
+                </a>
+                <a href="https://via.placeholder.com/800x600/d7bde2/ffffff?text=Tiramisu+Maison" data-lightbox="koulway" data-title="Desserts maison Tiramisu">
+                    <img src="https://via.placeholder.com/300x225/d7bde2/ffffff?text=Tiramisu" loading="lazy" alt="Tiramisu">
+                </a>
+            </div>
+            
+            <div class="gallery-stats">
+                <span><i class="fas fa-images"></i> 154+ photos Google</span>
+                <a href="https://goo.gl/maps/KoulwayTetouan" class="btn-secondary" target="_blank">Voir Toutes les Photos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact & Localisation</h2>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Adresse</h3>
+                        <p>232 Av. Omar Al Mokhtar<br>Tétouan, Maroc</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <h3>Téléphone</h3>
+                        <p><a href="tel:+212612345678">+212 6 12 34 56 78</a></p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <h3>Horaires</h3>
+                        <p>Lun-Dim: 11h00 - 23h00<br>Livraison: 11h30 - 22h30</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <h3>WhatsApp</h3>
+                        <p><a href="https://wa.me/212612345678" target="_blank">Nous Contacter</a></p>
+                    </div>
+                </div>
+
+                <div class="contact-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3271.8765432!2d-5.373456!3d35.576789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzXCsDM0JzM2LjQiTiA1wrAyMicyNy4yIlc!5e0!3m2!1sfr!2s!4v1234567890" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Koulway Street Food. Tous droits réservés.</p>
+            <div class="social-links">
+                <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
